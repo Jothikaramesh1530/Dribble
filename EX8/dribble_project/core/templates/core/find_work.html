@@ -1,0 +1,42 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Find Work - Dribbble Clone</title>
+    <link rel="stylesheet" href="{% static 'core/css/style.css' %}">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-left">
+            <a href="{% url 'home' %}" class="brand">Dribbble</a>
+            <ul class="nav-links">
+                <li><a href="{% url 'inspiration' %}">Inspiration</a></li>
+                <li><a href="{% url 'find_work' %}" class="active-link">Find Work</a></li>
+                <li><a href="{% url 'learn_design' %}">Learn Design</a></li>
+                <li><a href="{% url 'go_pro' %}">Go Pro</a></li>
+            </ul>
+        </div>
+        <a href="{% url 'home' %}" class="btn-signin">← Back to Home</a>
+    </nav>
+    <section class="hero">
+        <h1>The #1 Job Board for Graphic Design Jobs</h1>
+        <p>Browse remote and full-time opportunities at leading design teams.</p>
+    </section>
+    <div class="jobs-list">
+        <div class="job-card">
+            <div><h3>Senior Product Designer</h3><p style="color:#6e6d7a;">Figma • Remote • Full-Time</p></div>
+            <a href="{% url 'signup' %}" class="btn-signup">Apply Now</a>
+        </div>
+        <div class="job-card">
+            <div><h3>UI/UX Visual Designer</h3><p style="color:#6e6d7a;">Zoho • Chennai / Hybrid • Full-Time</p></div>
+            <a href="{% url 'signup' %}" class="btn-signup">Apply Now</a>
+        </div>
+        <div class="job-card">
+            <div><h3>Brand Identity Illustrator</h3><p style="color:#6e6d7a;">Studio Nova • Freelance</p></div>
+            <a href="{% url 'signup' %}" class="btn-signup">Apply Now</a>
+        </div>
+    </div>
+    <footer>Designed & Developed by: Jothika Ramesh | Register Number: [26016924]</footer>
+</body>
+</html>
